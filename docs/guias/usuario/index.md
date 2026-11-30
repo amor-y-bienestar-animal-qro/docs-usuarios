@@ -19,7 +19,7 @@ El registro de ABAQ ofrece dos modalidades de colaborador. La modalidad se elige
 === "Estudiante de Servicio Social"
 
     - Requiere validar sus **480 horas curriculares oficiales** con su institución educativa.
-    - Se registra con **correo institucional** (`@alumnos.uaq.edu.mx` u otro dominio institucional) y datos académicos.
+    - Se registra con **correo electrónico válido** (se recomienda correo institucional como `@alumnos.uaq.edu.mx` u otro dominio universitario, aunque la plataforma admite cualquier correo electrónico válido del estudiante) y datos académicos.
     - El sistema muestra el progreso de horas acreditadas, pendientes y porcentaje de servicio social completado.
     - Al concluir las horas, puede descargar su Constancia de Término.
 
@@ -36,4 +36,4 @@ Independientemente de la modalidad, ambos perfiles comparten las siguientes pant
 
 ## Manual para el personal administrativo
 
-Si usted forma parte de la Coordinación de Voluntariado y opera la plataforma con perfil administrativo, consulte el [Manual para Administrador](../administrador/manual-administrador.md). Describe la gestión de expedientes, convocatorias, asistencias, pláticas, campañas, adopciones, placas, respaldos y notificaciones.
+Si usted forma parte de la Coordinación de Voluntariado y opera la plataforma con perfil administrativo, consulte el **Manual para Administrador**, disponible en la documentación de administración de la Coordinación. Describe la gestión de expedientes, convocatorias, asistencias, pláticas, campañas, adopciones, placas, respaldos y notificaciones.

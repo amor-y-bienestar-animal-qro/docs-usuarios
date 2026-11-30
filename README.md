@@ -1,4 +1,4 @@
-# ABAQ — Manuales
+# ABAQ — Manuales de usuario (sitio público)
 
 Sitio público con los manuales de usuario de la **Plataforma ABAQ** y del **Organizador ABAQ**, construido con [Zensical](https://zensical.org).
 
@@ -11,10 +11,10 @@ docs/
 ├── index.md                     # Página de inicio
 ├── guias/
 │   ├── index.md                 # Índice de manuales de la plataforma
-│   ├── usuario/                 # Manuales para Servicio Social y Voluntario General
-│   └── administrador/           # Manual para la Coordinación
-└── organizador-abaq/            # Manuales del colaborador y del administrador
+│   └── usuario/                 # Manuales para Servicio Social y Voluntario General
+└── organizador-colaborador/            # Manual del colaborador de Organizador ABAQ
 ```
+*(El Manual para Administrador reside en el repositorio independiente `documentacion/`).*
 
 ## Desarrollo local
 

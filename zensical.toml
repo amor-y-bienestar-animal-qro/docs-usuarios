@@ -1,5 +1,5 @@
 [project]
-site_name = "ABAQ — Documentación"
+site_name = "ABAQ — Manuales de usuario (público)"
 site_url = "https://proyecto-web-abaq.github.io/documentation1/"
 site_description = "Manuales de usuario de MiPortal ABAQ y del Organizador ABAQ."
 site_author = "Equipo de Desarrollo ABAQ"
@@ -21,7 +21,7 @@ nav = [
     ]}
   ]},
   { "Organizador ABAQ" = [
-    { "Manual del Colaborador" = "organizador-abaq/manual-colaborador.md" }
+    { "Manual del Colaborador" = "organizador-colaborador/manual-colaborador.md" }
   ]}
 ]
 

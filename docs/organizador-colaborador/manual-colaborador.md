@@ -11,7 +11,6 @@ Este manual está dirigido a las personas que colaboran con ABAQ Querétaro y re
 
     - Los nombres de botones, pestañas y etiquetas aparecen entre comillas exactamente como se muestran en la interfaz.
     - La plataforma se encuentra disponible en <https://organizador-production-4fc3.up.railway.app>.
-    - Los recuadros **«Captura pendiente»** indican el lugar donde se insertará la captura de pantalla correspondiente. El nombre de archivo sugerido se indica en cada recuadro y las imágenes deberán guardarse en `docs/organizador-abaq/attachments/`.
 
 ## Índice de capturas de pantalla
 
@@ -43,9 +42,7 @@ El acceso al Organizador se otorga por invitación: un administrador de ABAQ reg
 
     El enlace de invitación **vence a las 24 horas** y solo puede utilizarse **una vez**. Si al abrirlo aparece la leyenda «Invitación no disponible», solicite a un administrador que le envíe una nueva invitación.
 
-!!! example "📷 Captura pendiente — `org-col-01-correo-invitacion.png`"
-
-    Correo de invitación recibido, mostrando el remitente, el asunto y el botón o enlace de activación.
+![Correo de invitación recibido, mostrando el remitente, el asunto y el botón o enlace de activación](attachments/org-col-01-correo-invitacion.png)
 
 ### 1.2 Crear la contraseña
 
@@ -56,9 +53,7 @@ El acceso al Organizador se otorga por invitación: un administrador de ABAQ reg
 
 **Consejo:** utilice una frase fácil de recordar para usted y difícil de adivinar para otros, por ejemplo cuatro palabras sin relación entre sí.
 
-!!! example "📷 Captura pendiente — `org-col-02-crear-password.png`"
-
-    Pantalla «Crea tu contraseña» con los campos de contraseña y confirmación (indicación «Mínimo 12 caracteres»).
+![Pantalla «Crea tu contraseña» con los campos de contraseña y confirmación (indicación «Mínimo 12 caracteres»)](attachments/org-col-02-crear-password.png)
 
 ---
 
@@ -70,9 +65,7 @@ El acceso al Organizador se otorga por invitación: un administrador de ABAQ reg
 
 El sistema lo dirigirá automáticamente a su panel de tareas («Mis actividades»).
 
-!!! example "📷 Captura pendiente — `org-col-03-login.png`"
-
-    Pantalla «ABAQ - Iniciar sesión» con los campos de correo y contraseña.
+![Pantalla «ABAQ - Iniciar sesión» con los campos de correo y contraseña](attachments/org-col-03-login.png)
 
 ??? question "Mensajes que pueden aparecer al iniciar sesión"
 
@@ -101,9 +94,7 @@ Las tarjetas se agrupan por estado:
 **Categorías:** Legal, RH, Finanzas, Mercadotecnia, Relaciones Públicas, Investigación y Vinculación.
 **Prioridades:** Alta, Media y Baja.
 
-!!! example "📷 Captura pendiente — `org-col-04-mis-tareas.png`"
-
-    Panel «Mis actividades» con al menos una tarjeta en cada sección (pendiente, en proceso y completada).
+![Panel «Mis actividades» con al menos una tarjeta en cada sección (pendiente, en proceso y completada)](attachments/org-col-04-mis-tareas.png)
 
 ---
 
@@ -125,9 +116,7 @@ flowchart LR
 
     Únicamente la persona responsable puede iniciar una tarea, y solo cuando se encuentra en estado *Pendiente*. Si la tarea ya fue iniciada o completada, aparecerá el aviso «La tarea ya fue iniciada o completada.»
 
-!!! example "📷 Captura pendiente — `org-col-05-iniciar-tarea.png`"
-
-    Tarjeta de una tarea pendiente con el botón «Iniciar tarea» visible.
+![Tarjeta de una tarea pendiente con el botón «Iniciar tarea» visible](attachments/org-col-05-iniciar-tarea.png)
 
 ### 4.2 Finalizar una tarea
 
@@ -146,9 +135,7 @@ Al concluir el trabajo, registre el resultado para que la Coordinación conozca 
 
 **Consejo:** en la justificación, mencione resultados concretos (por ejemplo, «Se publicaron 3 piezas de la campaña de adopción; alcanzaron 1,200 personas»). Esta información alimenta las estadísticas de la asociación.
 
-!!! example "📷 Captura pendiente — `org-col-06-finalizar-tarea.png`"
-
-    Formulario «Finalizar tarea» con los campos de horas, nivel de beneficio y justificación llenos con datos de ejemplo.
+![Formulario «Finalizar tarea» con los campos de horas, nivel de beneficio y justificación llenos con datos de ejemplo](attachments/org-col-06-finalizar-tarea.png)
 
 ---
 
@@ -161,27 +148,33 @@ Cada tarea cuenta con un espacio de comentarios para dejar avances, dudas u obse
 3. Escriba su mensaje en «Agregar un comentario».
 4. Presione «Guardar comentario».
 
-!!! example "📷 Captura pendiente — `org-col-07-comentarios.png`"
-
-    Ventana «Comentarios adicionales» con dos o tres comentarios en el historial y el campo para agregar uno nuevo.
+![Ventana «Comentarios adicionales» con dos o tres comentarios en el historial y el campo para agregar uno nuevo](attachments/org-col-07-comentarios.png)
 
 ---
 
 ## 6. Notificaciones
 
-El icono de campana de la barra superior muestra un contador con los avisos no leídos. Al abrirlo, se despliega la lista de notificaciones.
+El ícono de campana de la barra superior muestra un contador con los avisos no leídos. Al abrirlo, se despliega el menú de notificaciones.
 
-El Organizador le avisa, entre otros casos, cuando:
+El Organizador le avisa por dos canales:
 
-- Se le asigna una **nueva tarea** (este aviso también llega por **correo electrónico**).
-- Un administrador **cambia el estado** de una de sus tareas en el tablero.
-- Una tarea **vence mañana**, **vence hoy** o ya está **vencida** sin haberse completado.
+- **Sistema**: el aviso aparece en el **menú de notificaciones** (la campana).
+- **Correo**: el aviso llega a la dirección registrada en su cuenta.
+
+| Aviso | Cuándo llega | Sistema (menú de notificaciones) | Correo |
+|---|---|---|---|
+| **Invitación a ABAQ Organizador** | Un administrador le crea su cuenta. Incluye el enlace para crear su contraseña. | No | Sí |
+| **Nueva tarea asignada** | Un administrador le asigna una tarea. | Sí | Sí, con la fecha límite, la prioridad y la descripción |
+| **Estado de tarea actualizado** | Un administrador mueve una de sus tareas en el tablero. | Sí | No |
+| **Tarea vence mañana** | Una tarea pendiente vence al día siguiente. | Sí | No |
+| **Tarea vence hoy** | Una tarea pendiente vence ese día. | Sí | No |
+| **Tarea vencida** | Una tarea pasó su fecha límite sin completarse. | Sí | No |
+
+Los avisos de vencimiento se generan cuando usted abre el Organizador. No se repiten si ya tiene uno igual para esa tarea.
 
 Para mantener la bandeja ordenada, haga clic sobre una notificación para marcarla como leída, o utilice la opción para marcar todas como leídas.
 
-!!! example "📷 Captura pendiente — `org-col-08-notificaciones.png`"
-
-    Panel de notificaciones desplegado con avisos leídos y no leídos (por ejemplo, «Nueva tarea asignada» y «Tarea vence mañana»).
+![Panel de notificaciones desplegado con avisos leídos y no leídos (por ejemplo, «Nueva tarea asignada» y «Tarea vence mañana»)](attachments/org-col-08-notificaciones.png)
 
 ---
 
@@ -194,11 +187,15 @@ El botón flotante del calendario abre una vista mensual con las tareas ubicadas
 3. Haga clic en una tarea para ver su detalle: nombre, responsable, fecha, prioridad, estado y descripción.
 4. Cierre el detalle con la «X» o con la tecla **Esc**.
 
-Las tareas se distinguen por color según su estado (*Pendiente* o *En proceso*).
+### Cómo funciona el calendario
 
-!!! example "📷 Captura pendiente — `org-col-09-calendario.png`"
+- Muestra **solo sus tareas** en estado *Pendiente* o *En proceso*; las completadas y canceladas no aparecen.
+- Cada tarea se ubica en el día de su **fecha límite**.
+- Color ámbar = *Pendiente*; azul = *En proceso*. El día actual aparece resaltado en un círculo azul.
+- Si un día no tiene tareas, queda vacío: no se muestran tareas antiguas.
+- Al hacer clic en una tarea se abre su detalle (responsable, fecha, prioridad, estado y descripción).
 
-    Vista mensual del calendario con varias tareas y el detalle de una de ellas abierto.
+![Vista mensual del calendario con varias tareas y el detalle de una de ellas abierto](attachments/org-col-09-calendario.png)
 
 ---
 
@@ -222,4 +219,4 @@ Las tareas se distinguen por color según su estado (*Pendiente* o *En proceso*)
 
 ---
 
-**Relacionado:** [Manual del Administrador](manual-administrador.md)
+**Relacionado:** *Manual del Administrador* del Organizador ABAQ (documentación de administración de la Coordinación).

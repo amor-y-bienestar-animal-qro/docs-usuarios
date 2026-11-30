@@ -11,7 +11,7 @@ Este manual está dirigido a estudiantes universitarios que realizan su **Servic
 
     - Los nombres de botones, pestañas y etiquetas aparecen entre comillas exactamente como se muestran en la interfaz.
     - Las cifras y folios que aparecen en las capturas pertenecen a una cuenta de demostración; en su cuenta verá sus propios datos.
-    - El **folio institucional** (formato `SS-YYMMDD-XX`, por ejemplo `SS-260818-01`) identifica de forma única su expediente y se utiliza en constancias y comunicaciones con la Coordinación. Los folios de participación siguen el formato `OP-CAT-YYMMDD-XXXX`. La sección 1.1 explica ambos tipos y su uso.
+    - El **folio de expediente** (formato `SS-AAMMDD-XXXXXX`) identifica de forma única su expediente y se utiliza en cartas y comunicaciones con la Coordinación. Las convocatorias y las vinculaciones tienen folios propios que comienzan con `OP-`. La sección 1.1, **Tus folios**, explica cada uno y para qué sirve.
 
 ## Índice de capturas de pantalla
 
@@ -37,15 +37,16 @@ Este manual incluye las siguientes capturas de pantalla, en el orden en que apar
 | 16 | `compartido-02-cancelar-asistencia.png` | Modal de cancelación de asistencia | [5.4 Cancelar asistencia](#54-cancelar-asistencia) |
 | 17 | `ss-07-detalle-actividad.png` | Detalle de una actividad | [5.5 Detalle de una actividad](#55-detalle-de-una-actividad) |
 | 18 | `ss-06-participaciones-historial.png` | Mi historial de participación | [5.6 Mi historial](#56-mi-historial) |
-| 19 | `ss-08-modal-vinculacion.png` | Formulario «Registrar vinculación» | [6.1 Formulario de registro](#61-formulario-de-registro) |
-| 20 | `ss-08b-modal-vinculacion-horas.png` | Campos dinámicos según la opción elegida | [6.2 Opciones de participación y campos dinámicos](#62-opciones-de-participacion-y-campos-dinamicos) |
-| 21 | `ss-08c-modal-vinculacion-calculo.png` | Cálculo oficial de horas y comprobante | [6.3 Cálculo oficial de horas](#63-calculo-oficial-de-horas) |
-| 22 | `compartido-03-detalle-vinculacion.png` | Seguimiento de una vinculación enviada | [6.4 Envío y seguimiento](#64-envio-y-seguimiento) |
-| 23 | `ss-09-perfil-datos.png` | Expediente del estudiante: resumen y control de horas | [7.1 Resumen y control de horas](#71-resumen-y-control-de-horas) |
-| 24 | `ss-10-perfil-documentos.png` | Expediente del estudiante: documentos y constancias | [7.3 Documentos del expediente](#73-documentos-del-expediente) |
-| 25 | `ss-11-notificaciones.png` | Centro de notificaciones | [8. Notificaciones](#8-notificaciones) |
-| 26 | `movil-03-home-ss.png` | Panel de inicio en dispositivo móvil | [9. Uso desde dispositivos móviles](#9-uso-desde-dispositivos-moviles) |
-| 27 | `movil-04-menu-ss.png` | Menú de navegación en dispositivo móvil | [9. Uso desde dispositivos móviles](#9-uso-desde-dispositivos-moviles) |
+| 19 | `ss-vinculacion-esterilizacion-individual.png` | Formulario «Registrar vinculación»: explicación «¿Vinculación o apoyo?» y esterilización individual | [6.1 Formulario de registro](#61-formulario-de-registro) |
+| 20 | `ss-08b-modal-vinculacion-horas.png` | Campos dinámicos según el tipo de vinculación | [6.2 Tipos de vinculación y campos dinámicos](#62-tipos-de-vinculacion-y-campos-dinamicos) |
+| 21 | `ss-vinculacion-esterilizacion-campana.png` | Campaña de esterilización a bajo costo | [6.3 Vinculación de esterilización](#63-vinculacion-de-esterilizacion) |
+| 22 | `ss-08c-modal-vinculacion-calculo.png` | Cálculo oficial de horas y comprobante | [6.4 Cálculo oficial de horas](#64-calculo-oficial-de-horas) |
+| 23 | `compartido-03-detalle-vinculacion.png` | Seguimiento de una vinculación enviada | [6.5 Envío y seguimiento](#65-envio-y-seguimiento) |
+| 24 | `ss-09-perfil-datos.png` | Expediente del estudiante: resumen y control de horas | [7.1 Resumen y control de horas](#71-resumen-y-control-de-horas) |
+| 25 | `ss-10-perfil-documentos.png` | Expediente del estudiante: documentos y constancias | [7.3 Documentos del expediente](#73-documentos-del-expediente) |
+| 26 | `ss-11-notificaciones.png` | Centro de notificaciones | [8. Notificaciones](#8-notificaciones) |
+| 27 | `movil-03-home-ss.png` | Panel de inicio en dispositivo móvil | [9. Uso desde dispositivos móviles](#9-uso-desde-dispositivos-moviles) |
+| 28 | `movil-04-menu-ss.png` | Menú de navegación en dispositivo móvil | [9. Uso desde dispositivos móviles](#9-uso-desde-dispositivos-moviles) |
 
 ## 1. Acerca de la plataforma
 
@@ -55,26 +56,61 @@ Como **Voluntario de Servicio Social**, su objetivo en la plataforma es completa
 
 !!! warning "Regla institucional importante"
 
-    Dos meses de inactividad no previamente notificada causarán la **baja automática del programa**. Si no podrá participar durante un periodo prolongado, comuníquelo con antelación a la Coordinación de Voluntariado.
+    Conforme al reglamento institucional, dos meses de inactividad no previamente notificada son causal de **baja administrativa del programa** (aplicada por la Coordinación tras revisión del expediente; la plataforma no ejecuta bajas automáticas por temporizador). Si no podrá participar durante un periodo prolongado, comuníquelo con antelación a la Coordinación de Voluntariado.
 
-### 1.1 Folios del expediente y de las participaciones
+### 1.1 Tus folios
 
-La plataforma utiliza dos familias de folios. Ambos son identificadores únicos y la referencia más segura para localizar información o comunicarse con la Coordinación.
+Un **folio** es un código único que identifica un registro dentro de ABAQ. Es la referencia más segura para localizar información o para comunicarse con la Coordinación, porque evita confusiones entre personas o actividades con nombres parecidos. Como estudiante de Servicio Social, estos son los folios que le incumben:
 
-| Folio | Formato | Qué identifica | Dónde aparece |
-|-------|---------|----------------|---------------|
-| **Folio de expediente** | `SS-YYMMDD-XX` | Su expediente de Servicio Social | Encabezado del panel y de **Mi perfil**, constancias, correos, notificaciones y búsquedas |
-| **Folio de participación** | `OP-CAT-YYMMDD-XXXX` | Cada vinculación individual o actividad grupal | **Mis participaciones**, **Mi historial**, notificaciones y comprobantes |
+| Folio | Formato de ejemplo | Qué identifica | Dónde lo ve | Para qué lo usa |
+|-------|--------------------|----------------|-------------|-----------------|
+| **Folio de expediente** | `SS-AAMMDD-XXXXXX` | Su expediente de Servicio Social. Se asigna al registrarse y no cambia. | Pantalla de expediente recibido al terminar el registro; encabezado de **Inicio** y de **Mi perfil**; campo **Folio de expediente** de **Mi perfil**; tarjeta de identificación del formulario **Registrar vinculación**; tabla **Historial** de **Mi perfil**. | Con su correo, la plataforma consulta el estatus de su solicitud mientras la Coordinación la revisa. Indíquelo en todo trámite o mensaje a la Coordinación. |
+| **Folio de convocatoria** (apoyo) | `OP-EVE-AAMMDD-XXXXXX` | Una convocatoria publicada por ABAQ. Es **el mismo para todas las personas inscritas**. En una serie de fechas, cada fecha tiene su propio folio. | Tarjetas de **Mis participaciones** y de su agenda, tabla **Mi historial** y tabla **Historial** de **Mi perfil**. | Identificar la convocatoria en la que se inscribió o participó, buscarla en **Mis participaciones** y referirla ante la Coordinación. |
+| **Folio de vinculación** | `OP-` + tipo + `-AAMMDD-XXXXXX`; por ejemplo, `OP-STE-…` | Una vinculación que usted registró. Cada vinculación tiene el suyo. | Tarjetas de **Mis participaciones**, tabla **Mi historial**, tabla **Historial** de **Mi perfil** y notificaciones de validación. | Dar seguimiento a la vinculación y referirla ante la Coordinación, que la revisa con este folio. |
+| **Folio de la carta de inicio** | `SS-AAMMDD-XXXXXX-CI` | Su carta de inicio de Servicio Social. | Impreso en la carta (**Mi perfil** > **Carta de inicio** > **Ver y descargar carta**). | Identificar la carta ante su institución educativa o la Coordinación. |
+| **Folio de la carta de término** | `SS-AAMMDD-XXXXXX-CT` | Su carta de término, que se emite al completar las horas. | Impreso en la carta (**Mi perfil** > **Carta de término** > **Ver y descargar carta**). | Identificar la carta ante su institución educativa o la Coordinación. |
 
-El **folio de expediente** se asigna al crear su cuenta y se conserva sin cambios durante todo su servicio social. En el folio operativo `SS-YYMMDD-XX`, el bloque `YYMMDD` registra la fecha de emisión y los dos caracteres finales distinguen su registro; por ejemplo, `SS-260818-01` se emitió el 18 de agosto de 2026. Este folio aparece en su **Constancia de Inicio**, en la **Constancia de Término** y en la correspondencia oficial.
+El segmento `AAMMDD` indica la fecha (año, mes y día con dos dígitos cada uno). Los folios de las cartas son su folio de expediente seguido de `-CI` (carta de inicio) o `-CT` (carta de término).
 
-El **folio de participación** se genera para cada registro. El segmento `CAT` indica la modalidad: `EVE` para convocatorias y eventos, `TLK` para pláticas, `MED` para difusión en medios, `SOC` para redes sociales, `ADO` para adopciones, `MOD` para módulos de adopción, `DON` para donativos, `STE` para esterilizaciones, `CAM` para campañas, entre otras. En una convocatoria, el folio `OP-EVE-…` identifica la actividad y es el que se muestra a todos los inscritos; en una vinculación individual, el folio `OP-CAT-…` identifica su registro.
+En el folio de vinculación, las tres letras después de `OP-` indican el tipo de vinculación:
+
+| Código | Tipo de vinculación |
+|--------|---------------------|
+| `IDE` | Placas de identificación |
+| `STE` | Esterilización individual |
+| `CAM` | Campaña de esterilización a bajo costo |
+| `ADO` | Adopción de animal de compañía |
+| `MOD` | Coordinar módulo de adopción |
+| `TLK` | Plática de bienestar animal |
+| `MED` | Difusión en medios |
+| `SOC` | Publicación en redes sociales |
+| `DON` | Recaudación de fondos o donación en especie |
+| `ADM` | Apoyo administrativo |
+
+!!! info "Folios de 6 y de 4 caracteres hexadecimales"
+
+    Los folios nuevos terminan en un **código de 6 caracteres hexadecimales** (`0–9` y `A–F`). Los folios emitidos anteriormente terminan en **4 caracteres hexadecimales** y siguen siendo válidos: no necesita hacer ningún trámite para actualizarlos. Por eso, en las capturas de este manual puede ver ambos formatos.
 
 !!! tip "Cómo usar los folios"
 
-    - Use el botón de copia (⧉) que aparece junto al folio para llevarlo al portapapeles.
-    - En **Mis participaciones** puede buscar por folio para localizar una actividad o vinculación concreta (sección 5.2); en **Mi historial** cada registro muestra su folio (sección 5.6).
-    - Al escribir a la Coordinación, indique primero su **folio de expediente** y, si el asunto se refiere a una participación específica, agregue el **folio de participación**.
+    - Use el botón de copia (⧉) que aparece junto al folio para llevarlo al portapapeles y evitar errores al transcribirlo.
+    - En **Mis participaciones**, el buscador acepta el folio para localizar una convocatoria o una vinculación (sección 5.2).
+    - Al escribir a la Coordinación, indique primero su **folio de expediente** y, si el asunto se refiere a una convocatoria o vinculación concreta, agregue su folio `OP-…`.
+
+### 1.2 Apoyos y vinculaciones
+
+La plataforma distingue dos formas de colaborar con ABAQ. Conocer la diferencia le permite registrar cada actividad en el lugar correcto:
+
+| | **Apoyo** | **Vinculación** |
+|---|-----------|-----------------|
+| **Qué es** | Poner su tiempo y sus manos en una **convocatoria publicada por ABAQ**. | **Conseguir para ABAQ una oportunidad** conforme al reglamento. |
+| **Ejemplos** | Asistir a una limpieza de refugio, a un paseo, a una jornada de vacunación o a un módulo de adopción que ABAQ convocó. | Conseguir que alguien esterilice a su perro o gato con ABAQ; conseguir el lugar y el acuerdo para dar una plática; conseguir el médico y la campaña de esterilización a bajo costo dentro del presupuesto. |
+| **Cómo se registra** | Inscribiéndose a la convocatoria con **Inscribirme** (sección 5.2). La Coordinación pasa lista y valida su asistencia. | Con el botón **Registrar vinculación**, adjuntando su comprobante en PDF (sección 6). La Coordinación revisa la evidencia y la valida. |
+| **Horas** | Duración del apoyo × multiplicador de su forma de apoyo (sección 5.7). | Según la regla de cada tipo de vinculación (sección 6.4). |
+
+!!! note "Los apoyos no se registran como vinculación"
+
+    Si solo asistió a una convocatoria publicada por ABAQ, no use **Registrar vinculación**: su participación ya queda registrada al inscribirse y se acredita cuando la Coordinación valida su asistencia.
 
 ## 2. Acceso a la plataforma
 
@@ -84,18 +120,27 @@ Para ingresar al portal, diríjase a la página de acceso de ABAQ y complete el 
 
 ![Formulario de inicio de sesión de ABAQ con correo institucional, contraseña y verificación de seguridad](attachments/login.png)
 
-1. **Correo electrónico**: ingrese su correo institucional universitario (por ejemplo, `nombre.apellido@alumnos.uaq.edu.mx`). Este correo está vinculado a su expediente de 480 horas.
+1. **Correo electrónico**: ingrese el correo electrónico con el que registró su cuenta (se recomienda correo institucional universitario como `nombre.apellido@alumnos.uaq.edu.mx`, aunque el sistema acepta cualquier correo válido registrado en el alta). Este correo está vinculado a su expediente de 480 horas.
 2. **Contraseña**: escriba su clave de acceso. El ícono del ojo permite mostrar u ocultar el texto.
 3. **Verificación de seguridad**: complete la casilla **Verify you are human** de Cloudflare Turnstile, que protege el portal contra accesos automatizados.
 4. Pulse el botón **Iniciar sesión en ABAQ**.
 
 Si aún no dispone de una cuenta, pulse el enlace **¿Nuevo voluntario? Crear cuenta en ABAQ** y continúe con la sección 3 de este manual.
 
-Al iniciar sesión correctamente, el sistema lo dirige al panel de inicio del estudiante (sección 4). La barra de navegación superior muestra las secciones **Inicio**, **Mis participaciones** y **Mi perfil**, junto con la campana de notificaciones y el botón **Cerrar sesión**.
+Al iniciar sesión correctamente, el sistema lo dirige al panel de inicio del estudiante (sección 4). La barra de navegación superior muestra las secciones **Inicio**, **Mis participaciones** y **Mi perfil**, junto con la campana de notificaciones y el botón **Cerrar sesión**. La sesión permanece activa mediante cookie segura (`HttpOnly`) con expiración por inactividad de **8 horas** y vigencia máxima de **7 días**.
+
+### 2.2 Recuperación de contraseña olvidada
+
+Si olvidó su contraseña, en la pantalla de inicio de sesión (`/auth/login`) pulse el enlace **¿Olvidaste tu contraseña?**:
+
+1. El sistema abre la pantalla **Recuperar contraseña** (`/auth/forgot-password`).
+2. Ingrese su **Correo electrónico** registrado y complete la verificación **Verify you are human** (Cloudflare Turnstile).
+3. Pulse **Enviar enlace de recuperación**. Si el correo corresponde a una cuenta activa, recibirá un mensaje con un enlace de restablecimiento válido por **30 minutos** (máximo 3 solicitudes por hora).
+4. Al abrir el enlace recibido (`/auth/reset-password?token=...`), escriba y confirme su **Nueva contraseña** (mínimo 8 caracteres, cumpliendo las reglas de seguridad). Al guardar, el servidor actualiza la credencial y revoca las sesiones abiertas en otros dispositivos.
 
 ## 3. Registro de una nueva cuenta y onboarding
 
-El registro se realiza una sola vez y consta de una pantalla inicial de credenciales seguida de **cuatro fases** guiadas: perfil, inducción, «sobre mí» y documentos. Cada fase se guarda automáticamente a medida que se completa, lo que se indica con la etiqueta **Guardado**. Si cierra el navegador y vuelve más tarde, la plataforma conserva lo que ya había capturado.
+El registro se realiza una sola vez y consta de una pantalla inicial de credenciales seguida de **cuatro fases** guiadas: perfil, inducción, «sobre mí» y documentos. Cada fase guarda en el almacenamiento local del navegador los datos del formulario a medida que avanza (etiqueta **Guardado**); sin embargo, **por seguridad la contraseña no se almacena en el navegador (`localStorage`)**, por lo que si recarga o cierra la pestaña durante las Fases 1 a 4 el guardián de seguridad (`OnboardingGuard`) lo redirigirá a `/auth/signup` para volver a ingresar su correo y contraseña antes de continuar con los datos ya capturados.
 
 !!! note "Dos niveles de revisión"
     El **formulario** revisa sus datos mientras los escribe y le impide avanzar si falta un campo obligatorio o si un dato tiene un formato incorrecto. Al finalizar, el **servidor** vuelve a validar la información, la limpia y confirma la creación del expediente. El servidor es la autoridad final: por eso, aunque el formulario le permita continuar, un dato inválido detectado en el servidor puede impedir el alta. La sección 3.8 resume las reglas de captura.
@@ -115,7 +160,7 @@ A continuación, la plataforma solicita las credenciales de acceso de la cuenta:
 ![Formulario de creación de cuenta de Servicio Social con correo institucional y contraseña](attachments/ss-13-registro-credenciales.png)
 
 1. Verifique que la modalidad elegida sea **Servicio Social (480 horas)**; si no lo es, pulse **Cambiar tipo** para regresar a la selección anterior.
-2. **Correo electrónico institucional** (obligatorio): registre su correo `@alumnos.uaq.edu.mx` u otro dominio institucional. La plataforma indica que este correo es el que vincula su expediente de 480 horas.
+2. **Correo electrónico** (obligatorio): se recomienda registrar su correo institucional (`@alumnos.uaq.edu.mx` u otro dominio universitario), aunque el validador del sistema admite cualquier dirección de correo electrónico válida (`usuario@dominio`, máximo 254 caracteres). Este correo es el que vincula su expediente de 480 horas.
 3. **Contraseña** (obligatoria): mínimo 8 caracteres. El contador muestra el avance (por ejemplo, «0/8 caracteres mín.»). Use el botón **Mostrar** u **Ocultar** para revisar lo que escribe.
 4. **Confirmar Contraseña**: repita la contraseña; debe coincidir exactamente con la anterior.
 5. Pulse **Continuar a Fase 1**.
@@ -192,7 +237,7 @@ La Fase 2 comprende los **Módulos de Inducción ABAQ**: seis temas formativos d
 | **3. Arquetipos de marca** | Video en YouTube | 22:32 |
 | **4. Entrenamiento DISC** | Video en YouTube | 2:32 |
 | **5. Entrenamiento Generaciones** | Video en YouTube | 6:58 |
-| **6. La neurociencia de las emociones (Marian Rojas Estapé)** | Video en YouTube | 54:55 |
+| **6. La neurociencia de las emociones (Marian Rojas Estapé)** | Video en YouTube | 8:00 (fragmento seleccionado con temporizador de 480 s que inicia en el minuto 9:44 del video completo de 54:55) |
 
 En el **módulo 1** debe abrir los seis canales oficiales: **Página Web**, **Facebook**, **Instagram**, **LinkedIn**, **TikTok** y **Twitter / X**. Cada enlace se marca con **✓ Visitada**; después marque la casilla **He visitado la web y seguido las redes oficiales de ABAQ.**
 
@@ -215,7 +260,7 @@ Son **18 respuestas en total**. Cada una debe ser propia, completa y redactada c
 
 ### 3.5 Fase 3 · Sobre mí
 
-En esta fase la plataforma recopila información complementaria para su expediente. Se organiza en dos subsecciones: **01 · Semblanza y Habilidades** y **02 · Prioridad de Actividades Institucionales**.
+En esta fase la plataforma recopila información complementaria para su expediente. El índice de navegación lateral divide la captura en cuatro apartados (**01 · Semblanza y Biografía**, **02 · Talentos y Experiencia**, **03 · Motivación Principal** y **04 · Prioridad de Actividades**), agrupados visualmente en el formulario en dos bloques (`<fieldset>`): **01 · Semblanza y Habilidades** y **02 · Prioridad de Actividades Institucionales**.
 
 #### 01 · Semblanza y Habilidades
 
@@ -250,13 +295,13 @@ La plataforma solicita dos documentos en formato **PDF**:
 
 | Documento | Obligatorio | Formato |
 |-----------|-------------|---------|
-| **Identificación oficial vigente (INE o escolar)** | Sí | PDF de máximo 15 MB. |
-| **Currículum Vitae o Ficha de Presentación** | Sí | PDF de máximo 15 MB. |
+| **Identificación oficial vigente (INE o escolar)** | Sí | PDF de máximo 10 MB. |
+| **Currículum Vitae o Ficha de Presentación** | Sí | PDF de máximo 10 MB. |
 
-Use el botón **Adjuntar .PDF** de cada documento. El modal permite arrastrar el archivo o seleccionarlo con **Examinar archivo .PDF**; solo acepta archivos PDF y rechaza los que superan los 15 MB con los mensajes **Solo se permiten documentos en formato .PDF.** o **El archivo supera el límite de 15 MB.** Cuando el archivo queda listo, la tarjeta muestra el nombre y los botones **Cambiar** y **Eliminar**.
+Use el botón **Adjuntar .PDF** de cada documento. El modal permite arrastrar el archivo o seleccionarlo con **Examinar archivo .PDF**; solo acepta archivos PDF y rechaza los que superan los 10 MB con los mensajes **Solo se permiten documentos en formato .PDF.** o **El archivo supera el límite de 10 MB.** (en los componentes de zona de arrastre de vinculaciones y adopción pública, los literales equivalentes son **Solo se admiten documentos oficiales en formato .PDF.** y **El archivo seleccionado excede el límite permitido de 10 MB.**). Cuando el archivo queda listo, la tarjeta muestra el nombre y los botones **Cambiar** y **Eliminar**.
 
-!!! note "Enlaces de Google Drive o OneDrive"
-    La sección recuerda que, si comparte enlaces de Google Drive o OneDrive, deben tener acceso de lectura público o institucional permanente. Antes de guardarlos, ábralos en una ventana de incógnito para confirmar que cualquier revisor de ABAQ puede verlos sin solicitar permisos. Los archivos cargados con **Adjuntar .PDF** quedan resguardados directamente en el bucket institucional.
+!!! note "Carga directa al Bucket S3 y leyendas heredadas de nube"
+    Aunque el título de la subsección en la interfaz conserva la etiqueta heredada «Enlaces a documentos en la nube» y la nota sobre Google Drive o OneDrive, los archivos seleccionados con **Adjuntar .PDF** se suben y resguardan directamente como archivos PDF privados en el almacenamiento institucional (Bucket S3 de ABAQ). Si en otros apartados de su perfil llega a compartir un enlace externo (como el reporte de actividades), asegúrese de que tenga permiso de lectura para los revisores de ABAQ.
 
 #### 02 · Consentimiento legal y firma digital
 
@@ -264,7 +309,7 @@ Además de los documentos, debe cargar el **Reglamento Firmado a Mano (Obligator
 
 1. Descargue el reglamento con el enlace **Descargar Reglamento Oficial (.pdf)**.
 2. Imprímalo y fírmelo autógrafamente.
-3. Escanee o fotografíe el documento y guárdelo como PDF de máximo 15 MB.
+3. Escanee o fotografíe el documento y guárdelo como PDF de máximo 10 MB.
 4. Cárguelo con el botón **Cargar archivo .PDF**. También puede usar **Cambiar** o **Eliminar** mientras no envíe el expediente.
 5. Marque las tres casillas obligatorias:
     - **He leído y acepto el Aviso de Privacidad y Manejo de Datos**.
@@ -276,7 +321,7 @@ Los enlaces **Leer aviso ↗**, **Leer reglamento ↗** y **Leer términos ↗**
 ![Fase 4 del onboarding con carga del reglamento firmado a mano y aceptaciones](attachments/ss-18-onboarding-consentimientos.png)
 
 !!! warning "Nota para Servicio Social"
-    La plataforma le recuerda que **2 meses de inactividad no previamente notificada causarán la baja automática del programa**. Conserve sus datos de contacto actualizados y avise a la Coordinación si suspenderá actividades.
+    La plataforma le recuerda que **2 meses de inactividad no previamente notificada son causal de baja administrativa del programa** (aplicada manualmente por la Coordinación; no existe baja automática por temporizador). Conserve sus datos de contacto actualizados y avise a la Coordinación si suspenderá actividades.
 
 #### 03 · Confirmación y envío
 
@@ -285,13 +330,13 @@ Complete la verificación **Verify you are human** y pulse **Finalizar y crear c
 Si falta algún requisito, el botón muestra **Faltan N requisitos** y la pantalla lo lleva al primer campo por corregir. Al enviar, la plataforma vuelve a revisar las Fases 1 a 3 y, si alguna quedó incompleta, lo regresa a esa fase. Si el servidor rechaza el alta, aparece un aviso en la parte superior; la causa más común es que el correo ya esté registrado.
 
 !!! note "Validación de la Fase 4"
-    El formulario exige los dos documentos, el reglamento firmado y las tres aceptaciones; el modal solo permite PDF de hasta 15 MB. El servidor **no vuelve a abrir los PDF ni revalida las casillas**: su función es resguardar los archivos y registrar las aceptaciones. La revisión documental la realiza la Coordinación. Si el reglamento firmado llega correctamente, el servidor lo marca como aceptado en el expediente.
+    El formulario exige los dos documentos, el reglamento firmado y las tres aceptaciones; el modal solo permite PDF de hasta 10 MB. El servidor **no vuelve a abrir los PDF ni revalida las casillas**: su función es resguardar los archivos y registrar las aceptaciones. La revisión documental la realiza la Coordinación. Si el reglamento firmado llega correctamente, el servidor lo marca como aceptado en el expediente.
 
 ### 3.7 Aprobación del expediente
 
 Al enviar el formulario, la plataforma muestra la pantalla **¡Felicidades! Expediente recibido con éxito**, con el estado **En revisión por la coordinación**. Ahí puede consultar y copiar su **folio institucional** (botón **Copiar**), el nombre y correo registrados, la fecha de emisión del expediente y el tiempo de llenado.
 
-La Coordinación revisa los datos y documentos en **24 a 48 horas hábiles**, en estricto orden de registro. Cuando la solicitud se acepta, recibirá un correo y la pantalla se actualizará para permitir la descarga de la **Constancia de Inicio** y el ingreso a la plataforma. Para Servicio Social, la inducción otorga **10 horas** al aprobarse el expediente.
+La Coordinación revisa los datos y documentos en **24 a 48 horas hábiles**, en estricto orden de registro. Cuando la solicitud se acepta, recibirá un correo y la pantalla se actualizará para permitir la descarga de su **Constancia** (de la plática de bienestar animal de inducción) y el ingreso a la plataforma, habilitándose además en **Mi perfil** su **Carta de inicio** (`SS-AAMMDD-XXXXXX-CI`). Para Servicio Social, la inducción registra **10 horas** acreditadas en el expediente.
 
 ![Pantalla de expediente aprobado y cuenta activada con folio institucional y constancia de inicio](attachments/ss-19-expediente-bienvenida.png)
 
@@ -324,7 +369,7 @@ El formulario revisa cada dato mientras lo escribe y no le permite avanzar mient
 | **Fechas del servicio social** | Inicio no anterior a hoy; conclusión no anterior a hoy ni al inicio; años 1900 a 2100. |
 | **Redes sociales** | Hasta 100 caracteres por red. |
 | **Semblanza** | Obligatoria; hasta 2000 caracteres. |
-| **Documentos** | PDF de máximo 15 MB. |
+| **Documentos** | PDF de máximo 10 MB. |
 | **Consentimientos** | Tres aceptaciones obligatorias. |
 | **Verificación anti-bot** | Debe completarse antes de enviar el registro. |
 
@@ -380,7 +425,15 @@ El encabezado ofrece:
 
 - Los botones **Ver actividades para inscribirme** y **Registrar vinculación**.
 - Las píldoras de resumen: **participaciones en total**, **próximas en mi agenda**, **en revisión**, **validadas** y **horas acumuladas de 480 h**.
-- **Tu agenda de participación**: las convocatorias a las que se inscribió y las vinculaciones programadas para la semana en curso y la siguiente, organizadas por bloques **ESTA SEMANA** y la semana posterior. Cada tarjeta indica la fecha (por ejemplo, **Sáb 21 Nov**), el horario, el botón **Agregar al calendario**, el folio con su identificador `OP-…`, la categoría de la actividad, el cupo y el avance de su trámite, con los botones **Ver detalles**, **Ver asistentes** y **Cancelar asistencia**.
+- **Tu agenda de participación**: muestra únicamente lo que ocurre en una ventana de **14 días**: desde el lunes a las 00:00 de la semana en curso hasta el domingo a las 23:59 de la semana siguiente, organizada en los bloques **ESTA SEMANA** y **PRÓXIMA SEMANA**. Incluye:
+    - Convocatorias a las que se inscribió, ya sea **Inscrito**, con **Asistencia** o **Validada**.
+    - Vinculaciones **En revisión** o **Validada** (las rechazadas no se muestran).
+
+    Dentro de la ventana también aparecen los días de la semana en curso que ya pasaron, para conservar la visibilidad de lo realizado esta semana. Cada tarjeta indica la fecha, el horario, el botón **Agregar al calendario**, el folio `OP-…`, la categoría y las acciones **Ver detalles**, **Ver asistentes** y **Cancelar asistencia**.
+
+    Si no tiene nada en esos 14 días, la agenda **no muestra registros antiguos**: aparece vacía con el mensaje **«No hay nada que hacer en tu agenda por ahora»** y el contador **0 en tu agenda**. Sus participaciones anteriores se consultan en **Mi historial**.
+
+    ![Agenda de participación vacía con el mensaje No hay nada que hacer en tu agenda por ahora](attachments/ss-04b-agenda-vacia.png)
 
 ### 5.2 Búsqueda, filtros e inscripción
 
@@ -397,7 +450,7 @@ La lista dispone de:
 - **Filtros**: **Todas**, **Convocatorias** y **Vinculaciones**, con contador de resultados.
 - **Ordenar por**: por ejemplo, **Más recientes primero**.
 
-Cada tarjeta de convocatoria abierta muestra el folio, la etiqueta de estado (por ejemplo, **Convocatoria abierta**), la categoría (por ejemplo, **LIMPIEZA DE REFUGIO**), la fecha, el horario, los inscritos y el cupo, así como las horas que suma la actividad. El botón verde **Inscribirme** registra su participación de inmediato.
+Cada tarjeta de convocatoria abierta muestra el folio, la etiqueta de estado (por ejemplo, **Convocatoria abierta**), la forma de apoyo (por ejemplo, **APOYO EN LIMPIEZA DE REFUGIO**), la fecha, el horario, los inscritos y el cupo, así como las horas que suma la actividad (sección 5.7). El botón verde **Inscribirme** registra su participación de inmediato.
 
 !!! note "Estados que impiden inscribirse"
 
@@ -450,57 +503,137 @@ La pestaña **Mi historial** presenta la tabla **Mi historial de participación*
 
 Las vinculaciones incluyen el botón **Descargar comprobante (.PDF)** para recuperar el documento enviado a la Coordinación.
 
+### 5.7 Formas de apoyo y horas de una convocatoria
+
+Cada convocatoria pertenece a una de las **9 formas de apoyo** del reglamento. La forma de apoyo aparece como etiqueta en la tarjeta de la convocatoria (por ejemplo, **APOYO EN LIMPIEZA DE REFUGIO**) y determina el multiplicador de horas:
+
+| Forma de apoyo | Multiplicador |
+|----------------|---------------|
+| Apoyo en campaña de esterilización | 2× por hora |
+| Apoyo en jornada de vacunación, desparasitación e identificación | 2× por hora |
+| Apoyo en paseo de refugio | 2× por hora |
+| Apoyo en limpieza de refugio | **4× por hora** |
+| Apoyo en módulo de adopción | 2× por hora |
+| Apoyo en plática de bienestar animal | 2× por hora |
+| Apoyo en difusión, marchas y redes sociales | 2× por hora |
+| Apoyo administrativo, logística y acopio | 2× por hora |
+| Otro apoyo en actividad ABAQ | 2× por hora |
+
+Las horas que propone la plataforma se calculan así: **duración de la convocatoria × multiplicador**. Por ejemplo, una limpieza de refugio de 09:00 a 11:00 dura 2 horas y propone 2 × 4 = **8 h**; un paseo de refugio de 10:00 a 12:00 propone 2 × 2 = **4 h**. Este valor se muestra en la tarjeta de la convocatoria junto al ícono del reloj.
+
+!!! note "Las horas propuestas se validan"
+
+    Las horas propuestas no se suman de inmediato: se acreditan cuando la Coordinación pasa lista y valida su asistencia. La plataforma nunca acredita más horas de las que le faltan para completar las **480 h** reglamentarias.
+
+!!! info "Cambios de fecha u horario"
+
+    Si la Coordinación cambia la fecha o el horario de una convocatoria a la que usted está inscrito y su asistencia aún no se ha validado, su inscripción se ajusta automáticamente a la nueva fecha y a las nuevas horas. Revise su agenda con regularidad.
+
+La vista de tablero semanal (**Kanban**) es exclusiva de la Coordinación: en su cuenta, **Mis participaciones** se muestra siempre como lista.
+
 ## 6. Registro de vinculaciones
 
-Una **vinculación** es cualquier apoyo concreto que ofrece a ABAQ fuera de una convocatoria publicada: adopciones, placas, campañas, pláticas, difusión, publicaciones en redes, recaudaciones o apoyos administrativos. Las vinculaciones requieren un comprobante en formato `.PDF` y se acreditan únicamente tras la revisión de la Coordinación.
+Una **vinculación** consiste en **conseguir para ABAQ una oportunidad** conforme al reglamento: por ejemplo, que alguien esterilice a su perro o gato, el lugar y el acuerdo para dar una plática, una adopción, la colocación de placas, la difusión en medios o una recaudación. Las vinculaciones se registran con su comprobante en formato `.PDF` y se acreditan únicamente tras la revisión de la Coordinación. Los **apoyos** en convocatorias publicadas por ABAQ no se registran aquí (véase la sección 1.2).
 
 ### 6.1 Formulario de registro
 
-![Modal Registrar vinculación con proceso de verificación institucional y selección de opción](attachments/ss-08-modal-vinculacion.png)
+![Modal Registrar vinculación con la explicación vinculación o apoyo, el expediente del estudiante y la modalidad de esterilización individual](attachments/rework-2026-11/ss-vinculacion-esterilizacion-individual.png)
 
 Abra el formulario con el botón **Registrar vinculación** (disponible en el encabezado de **Mis participaciones** y en el menú móvil). El formulario incluye:
 
-1. **Proceso de verificación institucional**: aviso de que el registro no se acredita de forma automática; al enviarlo, la Coordinación de Voluntariado revisará su evidencia y emitirá su acreditación oficial sumando horas curriculares.
-2. **Identificación del expediente**: la tarjeta azul confirma el expediente activo y su folio institucional, con la leyenda «Estudiante de Servicio Social — Participación con conteo de horas curriculares»; por ejemplo, **[SS-260818-01] Andrea Sofía Martínez Ruiz**.
-3. **¿Cómo participaste?**: lista de opciones de participación.
-4. **Documento comprobante (.PDF)**: área para arrastrar y soltar el archivo, o el botón **Examinar archivo**. El documento debe ser oficial, en formato `.PDF` con un máximo de 15 MB, y se envía a resguardo cifrado en el repositorio institucional.
-5. **Nota para la Coordinación (opcional)**: descripción breve de la labor realizada.
-6. Los botones **Cancelar** y **Enviar a revisión de Coordinación**.
+1. **¿Vinculación o apoyo?**: recuadro que recuerda la diferencia entre ambos conceptos. Si lo que hizo fue asistir a una convocatoria, cierre el formulario e inscríbase a la convocatoria.
+2. **Proceso de verificación institucional**: aviso de que el registro no se acredita de forma automática; al enviarlo, la Coordinación de Voluntariado revisará su evidencia y emitirá su acreditación oficial sumando horas curriculares.
+3. **Identificación del expediente**: la tarjeta azul confirma su expediente y su folio, con la leyenda «Estudiante de Servicio Social — Vinculación con conteo de horas curriculares».
+4. **Tipo de vinculación conseguida**: lista de tipos de vinculación (sección 6.2).
+5. Los campos propios del tipo elegido (fecha, cantidad, participantes, etc.).
+6. **Cálculo Oficial de Horas**: recuadro con la regla y las horas que se acreditarían al aprobarse (sección 6.4).
+7. **Documento comprobante (.PDF)**: área para arrastrar y soltar el archivo, o el botón para examinarlo. Debe ser un documento oficial en formato `.PDF` de máximo 10 MB que respalde la vinculación.
+8. **Nota para la Coordinación (opcional)**: descripción breve de la oportunidad que consiguió.
+9. Los botones **Cancelar** y **Enviar a revisión de Coordinación**.
 
-### 6.2 Opciones de participación y campos dinámicos
+!!! tip "Adjunte siempre su comprobante"
+
+    El comprobante es la evidencia con la que la Coordinación valida su vinculación. Una vinculación sin comprobante, o con un comprobante ilegible, puede ser rechazada.
+
+### 6.2 Tipos de vinculación y campos dinámicos
 
 ![Modal Registrar vinculación con la opción de recaudación de fondos y sus campos de fecha y monto](attachments/ss-08b-modal-vinculacion-horas.png)
 
-Al elegir una opción, el formulario despliega los campos que corresponden a esa modalidad. Por ejemplo, la opción **9. Recaudación de fondos o donación en especie** solicita la **fecha de la recaudación** y el **monto recaudado en MXN**, y muestra el aviso **1 hora por cada $50 recaudados** con la nota de que la recaudación debe haber sido previamente acordada y contar con la evidencia correspondiente.
+El campo **Tipo de vinculación conseguida** ofrece las siguientes opciones. Su numeración sigue la del reglamento (el número 1 corresponde a los apoyos en convocatorias, que no se registran en este formulario):
 
-### 6.3 Cálculo oficial de horas
+- **2. Vinculación · Placas de identificación**
+- **3. Vinculación · Esterilización (individual o campaña a bajo costo)**
+- **4. Vinculación · Adopción de animal de compañía**
+- **5. Vinculación · Coordinar módulo de adopción**
+- **6. Vinculación · Plática de bienestar animal**
+- **7. Vinculación · Difusión en medios**
+- **8. Publicación en redes sociales**
+- **9. Recaudación de fondos o donación en especie**
+- **10. Apoyo administrativo**
+
+Al elegir un tipo, el formulario despliega los campos que le corresponden. Por ejemplo, **9. Recaudación de fondos o donación en especie** solicita la **Fecha de la recaudación** y el **Monto recaudado (MXN)**, y muestra el aviso **1 hora por cada $50 recaudados** con la nota de que la recaudación debe haber sido previamente acordada y contar con la evidencia correspondiente. La fecha no puede ser futura ni anterior al inicio de su servicio social.
+
+### 6.3 Vinculación de esterilización
+
+Al elegir **3. Vinculación · Esterilización (individual o campaña a bajo costo)**, aparece el campo obligatorio **Modalidad de vinculación de esterilización** con dos opciones:
+
+**1. Esterilización individual de perro o gato (inscripción con ABAQ · 10 h por animal)**
+
+Corresponde a cuando consiguió que alguien inscribiera con ABAQ a su perro o gato para esterilizarlo.
+
+- **Fecha de la esterilización** (obligatoria).
+- **Perros o gatos esterilizados** (obligatorio): número entero, mínimo 1. Sin esta cantidad no es posible enviar el registro.
+- Se acreditan **10 horas por cada animal**. Por ejemplo, 2 animales equivalen a **20 h**.
+- El folio de la vinculación comienza con `OP-STE-`.
+
+![Modal Registrar vinculación con la modalidad campaña a bajo costo y el campo de perros y gatos inscritos](attachments/rework-2026-11/ss-vinculacion-esterilizacion-campana.png)
+
+**2. Campaña a bajo costo (mín. 60 perros/gatos + instalaciones · 100 h)**
+
+Corresponde a cuando consiguió y coordinó una campaña a bajo costo en escuelas, empresas o colonias.
+
+- **Fecha de la campaña** (obligatoria).
+- **Perros y gatos inscritos** (obligatorio).
+- **¿Instalaciones completas?**: responda **Sí** únicamente si la sede contó con espacio para quirófano, área de recuperación, baños, luz, agua y área de espera.
+- Se acreditan **100 horas fijas** cuando se cumplen **los dos requisitos**: al menos **60 perros o gatos inscritos** e **instalaciones completas**.
+- El folio de la vinculación comienza con `OP-CAM-`.
+
+!!! warning "Campaña que no cumple los requisitos"
+
+    Si registra menos de 60 animales o responde **No** en **¿Instalaciones completas?**, el formulario muestra el aviso **Esta campaña acreditará 0 h**. Puede enviarla de todos modos para que quede constancia; la Coordinación la revisará.
+
+### 6.4 Cálculo oficial de horas
 
 ![Recuadro de cálculo oficial de horas con las horas a acreditar al aprobarse](attachments/ss-08c-modal-vinculacion-calculo.png)
 
-Para los estudiantes de Servicio Social, el formulario muestra el recuadro **CÁLCULO OFICIAL DE HORAS** con la regla de acreditación de la opción elegida y el resultado estimado en la insignia **Horas a acreditar al aprobarse: X h**. Las reglas institucionales por opción son:
+Para los estudiantes de Servicio Social, el formulario muestra el recuadro **Cálculo Oficial de Horas** con la regla del tipo elegido y el resultado estimado en la insignia **Horas a acreditar al aprobarse: X h**. Las reglas institucionales son:
 
-| Opción | Regla de acreditación |
-|--------|------------------------|
-| 1. Evento ABAQ (inscripción a convocatoria) | Multiplicador según la categoría del evento: **2×** en campaña de esterilización, apoyo a refugio (paseo), módulo de adopción, plática de bienestar animal y otros eventos; **4×** en apoyo a refugio (limpieza). Las horas acreditadas se calculan sobre cada hora de reloj realizada. |
+| Tipo de vinculación | Regla de acreditación |
+|---------------------|------------------------|
 | 2. Placas de identificación | **5 h** por cada placa colocada. |
-| 3. Campaña de esterilización y/o vacunación | **10 h** por cada animal de compañía esterilizado. |
+| 3. Esterilización individual | **10 h** por cada perro o gato inscrito con ABAQ y esterilizado. |
+| 3. Esterilización · campaña a bajo costo | **100 h** fijas con al menos **60** perros o gatos inscritos e instalaciones completas; **0 h** si falta algún requisito. |
 | 4. Adopción de animal de compañía | **100 h** por adopción; se acreditan al concluir los **15 días** de periodo de prueba. |
 | 5. Coordinar módulo de adopción | **40 h** por cada módulo coordinado. |
 | 6. Plática de bienestar animal | **50 h** fijas cuando el aforo alcanza al menos **50 participantes**; **0 h** si el aforo es menor. |
 | 7. Difusión en medios | **30 h** fijas por cobertura o difusión. |
 | 8. Publicación en redes sociales | **5 h** base más **1 h** por cada 5 reacciones obtenidas. |
 | 9. Recaudación de fondos o donación en especie | **1 h** por cada **$50 MXN** recaudados. |
-| 10. Apoyo administrativo | Asignación manual de horas autorizada por la Coordinación. |
+| 10. Apoyo administrativo | Usted indica las horas en el campo **Horas a acreditar**; ABAQ las determina de acuerdo con la actividad realizada. |
+
+!!! note "Tope de 480 horas"
+
+    La plataforma no permite registrar una vinculación cuyas horas sobrepasen las que le faltan para completar las **480 h** reglamentarias, y muestra un aviso cuando eso ocurre.
 
 !!! note "Horas de inducción"
 
-    Además de las vinculaciones, el proceso de inducción otorga **10 horas de servicio social** al aprobarse su expediente (véase la sección 3.7).
+    Además de las vinculaciones y los apoyos, el proceso de inducción otorga **10 horas de servicio social** al aprobarse su expediente (véase la sección 3.7).
 
-### 6.4 Envío y seguimiento
+### 6.5 Envío y seguimiento
 
 ![Detalle de una vinculación enviada con fecha registrada, horas solicitadas y comprobante descargable](attachments/compartido-03-detalle-vinculacion.png)
 
-Al enviar el formulario, la vinculación queda en el estado **1. Enviada** y pasa a **2. En revisión** mientras la Coordinación verifica la evidencia. Desde la tarjeta expandida (**Ocultar detalles**) podrá consultar:
+Al enviar el formulario, la vinculación recibe su folio `OP-…` y queda en el estado **1. Enviada**; pasa a **2. En revisión** mientras la Coordinación verifica la evidencia. Desde la tarjeta expandida (**Ocultar detalles**) podrá consultar:
 
 - **Forma de participar**: tipo de vinculación registrada.
 - **Fecha registrada**.
@@ -511,7 +644,7 @@ Cuando la Coordinación aprueba la vinculación, el estado pasa a **3. Validada*
 
 ## 7. Mi perfil
 
-La sección **Mi perfil** presenta el expediente institucional del estudiante. Se organiza en ocho bloques: resumen y control de horas, datos personales y de contacto, documentos, semblanza e intereses, reflexiones de inducción, consentimientos, redes sociales e historial de folios.
+La sección **Mi perfil** presenta el expediente institucional del estudiante. Se organiza en **nueve bloques**: resumen y control de horas, datos personales y de contacto, contraseña y sesiones, documentos, semblanza e intereses, reflexiones de inducción, consentimientos, redes sociales e historial de folios.
 
 ### 7.1 Resumen y control de horas
 
@@ -572,6 +705,13 @@ Al guardar, el servidor vuelve a validar ambos campos y solo permite modificar e
 !!! note "Correo de acceso y correo de contacto"
     Actualizar el **correo personal** no cambia el correo con el que inicia sesión: el acceso sigue siendo el **correo institucional** registrado en la cuenta.
 
+### 7.2.1 Contraseña y sesiones
+
+Debajo de los datos personales se encuentra el bloque **Contraseña y sesiones**, que agrupa dos controles de seguridad de la cuenta:
+
+1. **Cambiar contraseña** (`<app-change-password-form>`): permite actualizar su contraseña actual capturando la **Contraseña actual**, la **Nueva contraseña** (mínimo 8 caracteres) y **Confirmar nueva contraseña**. Al guardar (`PATCH /auth/change-password`), el servidor verifica la clave vigente, actualiza la credencial y revoca las demás sesiones activas.
+2. **Cerrar sesión en todos los dispositivos** (`<app-logout-everywhere>`): botón que invalida de inmediato todas las sesiones activas de su cuenta en cualquier navegador o teléfono (`POST /auth/logout-all`) y lo redirige a la pantalla de inicio de sesión.
+
 ### 7.3 Documentos del expediente
 
 ![Documentos del expediente en la nube con constancia de inicio, reporte de actividades y constancia de término](attachments/ss-10-perfil-documentos.png)
@@ -585,9 +725,10 @@ La sección **Expediente digital** organiza los documentos oficiales en dos grup
 
 **Documentación institucional de servicio social**
 
-- **Constancia de Inicio**: documento oficial emitido por ABAQ, disponible con el botón **Ver y descargar constancia** cuando la cuenta está activa.
+- **Constancia**: constancia de la plática de bienestar animal, emitida por ABAQ al aceptarse su expediente. Se abre con el botón **Ver y descargar constancia**; mientras no se acepte el expediente muestra **Se emite cuando la coordinación acepta el expediente.**
+- **Carta de inicio**: carta oficial de inicio de su servicio social, emitida al aceptarse su expediente. Se abre con **Ver y descargar carta** y lleva impreso el folio `SS-AAMMDD-XXXXXX-CI` (su folio de expediente seguido de `-CI`).
 - **Reporte de actividades**: enlace del periodo cuando la Coordinación lo haya cargado; se abre con **Abrir documento público ↗**.
-- **Constancia de Término**: **se emite al completar las horas del servicio**. La plataforma habilita el botón **Ver y descargar constancia** cuando las horas pendientes llegan a cero; mientras tanto muestra **Se emite al completar las horas del servicio.**
+- **Carta de término**: **se emite al completar las horas del servicio**. La plataforma habilita el botón **Ver y descargar carta** cuando las horas pendientes llegan a cero; mientras tanto muestra **Se emite al completar las horas del servicio.** Lleva impreso el folio `SS-AAMMDD-XXXXXX-CT`.
 
 Los documentos son de solo lectura. Si detecta un error o falta un archivo, comuníquese con la Coordinación.
 
@@ -629,24 +770,53 @@ Pulse **Modificar datos** para actualizar los usuarios. Cada campo admite hasta 
 
 La sección **Trazabilidad institucional — Historial** presenta la tabla de folios únicos asignados a su expediente, actividades grupales y participaciones individuales, con las columnas **Folio**, **Concepto**, **Detalle**, **Horas**, **Estado** y **Fecha**. El encabezado indica el número total de folios y la tabla se pagina.
 
-Cada folio (por ejemplo, `SS-260818-01` para el expediente o `OP-EVE-261121-4EA3` para una actividad asignada) puede copiarse para referencias ante la Coordinación. Si no hay registros, se muestra **Sin registros en tu historial**.
+Cada folio (por ejemplo, su folio de expediente `SS-…`, el folio `OP-EVE-…` de una convocatoria o el folio `OP-STE-…` de una vinculación de esterilización) puede copiarse para referencias ante la Coordinación. La sección 1.1 explica cada tipo de folio. Si no hay registros, se muestra **Sin registros en tu historial**.
 
 ## 8. Notificaciones
 
 ![Centro de notificaciones con avisos de nueva convocatoria y de vinculación validada](attachments/ss-11-notificaciones.png)
 
-El ícono de campana de la barra de navegación abre el **Centro de Notificaciones ABAQ**, un panel lateral con:
+El ícono de campana de la barra de navegación abre el **Centro de Notificaciones ABAQ**, que es el menú de notificaciones. Es un panel lateral con:
 
-- **Contador de no leídas** junto al título **Notificaciones**.
-- **Buscador** de notificaciones.
-- **Filtros**: **Todas**, **No leídas**, **Convocatorias** y **Vinculaciones**.
+- El **contador de no leídas**, junto al título **Notificaciones**.
+- Un **buscador** de notificaciones.
+- Los **filtros** **Todas**, **No leídas**, **Convocatorias**, **Vinculaciones** y **Mi Servicio Social**.
 - La acción **Marcar todas como leídas**.
 
-En este centro recibirá sus aceptaciones de expediente, constancias, avisos institucionales y el resumen semanal de actividades. Las notificaciones le informan, por ejemplo, de la validación de una vinculación, de la aprobación de su expediente o de la emisión de una constancia. La captura muestra una **nueva convocatoria** y la **validación de la vinculación** `OP-SOC-261027-77C3`, con 8 horas acreditadas.
+### Tipos de aviso
 
-!!! note "Filtros por rol"
+MiPortal le avisa por dos canales:
 
-    En la cuenta de Voluntario de Servicio Social, los filtros del centro de notificaciones corresponden al contexto de **Mi Servicio Social**.
+- **Sistema**: el aviso aparece en el **menú de notificaciones**, que se abre con el ícono de campana. Ahí se queda hasta que usted lo borre.
+- **Correo**: el aviso llega a la dirección registrada en su cuenta. Ese correo no aparece en el menú de notificaciones.
+
+Algunos avisos llegan por los dos canales.
+
+### Avisos que recibe
+
+| Aviso | Cuándo llega | Sistema (menú de notificaciones) | Correo | Filtro del menú |
+|---|---|---|---|---|
+| **¡Bienvenida(o) a ABAQ!** | La Coordinación aprueba su expediente. | Sí | Sí, con enlace a su carta de inicio y su constancia | Mi Servicio Social |
+| **Recordatorio: permanencia en Servicio Social** | Junto con la aprobación de su expediente. | Sí | No | Mi Servicio Social |
+| **Tu expediente requiere correcciones** | La Coordinación le devuelve el expediente con observaciones. | Sí | Sí | Mi Servicio Social |
+| **Tu participación en ABAQ fue dada de baja** | La Coordinación registra su baja. | Sí | Sí | Mi Servicio Social |
+| **Nueva convocatoria** | La Coordinación publica una convocatoria. | Sí | No | Convocatorias |
+| **Nueva serie de convocatorias** | La Coordinación publica una convocatoria que se repite. Recibe un solo aviso por toda la serie. | Sí | No | Convocatorias |
+| **Tu participación en … fue validada / Se registró tu inasistencia** | La Coordinación cierra una convocatoria en la que usted se inscribió. | Sí | No | Convocatorias |
+| **Tu semana en ABAQ** | Resumen semanal, el domingo (o el lunes). | Sí | Sí, cuando hay cupo de envío; si no lo hay, solo aparece en el menú | Convocatorias |
+| **La Coordinación registró una vinculación tuya** | La Coordinación registra una vinculación a su nombre. | Sí | No | Vinculaciones |
+| **Tu vinculación fue aprobada / no fue aprobada** | La Coordinación revisa su vinculación. | Sí | No | Vinculaciones |
+| **¡Concluiste tu Servicio Social!** | Usted completa las 480 horas. | Sí | Sí, con su carta de término | Vinculaciones |
+| **Restablece tu contraseña** | Usted solicita recuperar su contraseña. | No | Sí | — |
+| **Tu contraseña de ABAQ cambió** | Su contraseña se modifica. | No | Sí | — |
+
+!!! note "Solicitudes que usted envía"
+
+    Cuando usted solicita una vinculación, el aviso le llega a la Coordinación, no a usted. Usted recibe un aviso cuando la Coordinación la aprueba o la rechaza.
+
+!!! tip "Revise su carpeta de correo no deseado"
+
+    Los correos llegan con el remitente **ABAQ Querétaro**. Si no los ve en su bandeja de entrada, revise la carpeta de correo no deseado y marque el remitente como seguro.
 
 ## 9. Uso desde dispositivos móviles
 
@@ -674,16 +844,19 @@ Como referencia rápida, estas son las funcionalidades exclusivas del perfil de 
 | Horas reglamentarias | Meta de **480 h** con métricas de horas acreditadas, pendientes y progreso | Sin conteo de horas |
 | Registro | Correo institucional obligatorio y datos académicos (escuela, carrera, semestre, matrícula, CURP) | Correo personal, formación académica modular y ocupación |
 | Panel de inicio | Métricas de horas y gráficas «Progreso de servicio social» | Métricas de estado de cuenta y gráficas «Participación en actividades» |
-| Vinculación | Recuadro **Cálculo Oficial de Horas** con reglas de acreditación | Sin cálculo de horas |
+| Vinculación | Recuadro **Cálculo Oficial de Horas** con reglas de acreditación; cantidad de animales obligatoria en la esterilización individual | Sin cálculo de horas; las vinculaciones no suman horas |
+| Convocatorias (apoyos) | Horas propuestas: duración × multiplicador de la forma de apoyo | Sin conteo de horas |
+| Folios | Expediente `SS-…`, convocatorias, vinculaciones y cartas de inicio y término (`-CI`, `-CT`) | Expediente `VG-…`, convocatorias y vinculaciones |
 | Perfil editable | Correo personal, teléfono, semblanza y redes sociales | Teléfono, semblanza y redes sociales |
-| Constancias | Constancia de Inicio y **Constancia de Término** al completar las 480 h | Constancia de Inicio; sin constancia de término |
+| Documentos | Constancia, **Carta de inicio** y **Carta de término** al completar las 480 h | Constancia; sin cartas de inicio ni de término |
 
 ## 11. Recomendaciones finales
 
 1. **Verifique su correo institucional**: todas las comunicaciones oficiales y la vinculación de su expediente de 480 horas dependen de él.
 2. **Adjunte comprobantes claros**: una vinculación sin evidencia válida puede ser rechazada por la Coordinación; descargue siempre su comprobante desde el historial.
 3. **Dé seguimiento a sus estados**: revise periódicamente la barra de avance de cada participación para detectar rechazos o solicitudes de corrección.
-4. **Comunique sus ausencias**: recuerde que dos meses de inactividad no notificada provocan la baja automática del programa.
-5. **Descargue sus constancias**: conserve la Constancia de Inicio y, al terminar, obtenga su Constancia de Término desde **Mi perfil**.
+4. **Comunique sus ausencias**: recuerde que dos meses de inactividad no notificada son causal de baja administrativa del programa por parte de la Coordinación.
+5. **Descargue sus documentos**: conserve su constancia y su carta de inicio y, al terminar, obtenga su carta de término desde **Mi perfil**.
+6. **Registre cada cosa en su lugar**: inscríbase a las convocatorias para sus apoyos y use **Registrar vinculación** solo cuando haya conseguido una oportunidad para ABAQ.
 
 Para dudas sobre su expediente, utilice el canal **Soporte / Coordinación** disponible en la plataforma o comuníquese directamente con la Coordinación de Voluntariado ABAQ Querétaro.
