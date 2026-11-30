@@ -647,7 +647,7 @@ Cada folio (por ejemplo, su folio de expediente `VG-…`, el folio `OP-EVE-…` 
 
 ## 8. Notificaciones
 
-![Centro de notificaciones con avisos de nueva convocatoria y de participación validada](attachments/vg-12-notificaciones.png)
+![Centro de notificaciones con avisos de vinculación aprobada, inasistencia registrada y participación validada](attachments/vg-12-notificaciones.png)
 
 El ícono de campana de la barra de navegación abre el **Centro de Notificaciones ABAQ**, que es el menú de notificaciones. Es un panel lateral con:
 

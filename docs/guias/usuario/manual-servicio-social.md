@@ -774,7 +774,7 @@ Cada folio (por ejemplo, su folio de expediente `SS-…`, el folio `OP-EVE-…` 
 
 ## 8. Notificaciones
 
-![Centro de notificaciones con avisos de nueva convocatoria y de vinculación validada](attachments/ss-11-notificaciones.png)
+![Centro de notificaciones con tres avisos sin leer sobre vinculaciones aprobadas y no aprobadas](attachments/ss-11-notificaciones.png)
 
 El ícono de campana de la barra de navegación abre el **Centro de Notificaciones ABAQ**, que es el menú de notificaciones. Es un panel lateral con:
 
