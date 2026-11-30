@@ -219,4 +219,23 @@ El botón flotante del calendario abre una vista mensual con las tareas ubicadas
 
 ---
 
+## 9. Guía rápida: buscar, filtrar y ordenar
+
+El Organizador es sencillo: sus tareas ya vienen acomodadas por estado y por fecha, así que casi no necesita buscar ni filtrar.
+
+### Qué encontrará en cada pantalla
+
+| Pantalla | Puede buscar por | Filtros: qué muestra cada uno | Ordenar por |
+|---|---|---|---|
+| **Mis tareas** | — | Las tarjetas ya vienen separadas por estado: **Tareas pendientes**, **En proceso** y **Completadas**. Elija la sección que quiere ver. | Las tareas más nuevas aparecen primero. |
+| **Calendario** | — | Muestra solo sus tareas **Pendientes** (ámbar) y **En proceso** (azul). | Por día del mes. |
+| **Notificaciones (campana)** | — | Sin filtros. Las no leídas se distinguen de las leídas. | Primero las no leídas y luego las más nuevas. |
+
+### Ejemplos de uso diario
+
+- ¿Qué tengo que hacer hoy? Abra el **Calendario** y vea el día marcado con el círculo azul.
+- ¿Qué ya empecé? En **Mis tareas**, vea la sección **En proceso**.
+
+---
+
 **Relacionado:** *Manual del Administrador* del Organizador ABAQ (documentación de administración de la Coordinación).

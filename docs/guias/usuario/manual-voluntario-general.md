@@ -731,3 +731,32 @@ Como referencia rápida, estas son las características propias del perfil de **
 6. **Participe en las convocatorias abiertas**: revise la agenda de **Mis participaciones** para no perder las actividades de las próximas dos semanas.
 
 Para dudas sobre su expediente, utilice el canal **Soporte / Coordinación** disponible en la plataforma o comuníquese directamente con la Coordinación de Voluntariado ABAQ Querétaro.
+
+## 12. Guía rápida: buscar, filtrar y ordenar
+
+En las listas encontrará hasta tres herramientas para llegar rápido a lo que necesita. Funcionan como ordenar papeles sobre un escritorio:
+
+| Herramienta | Para qué sirve | Cómo se usa |
+|---|---|---|
+| 🔎 **Buscar** | Encontrar algo que ya conoce. | Escriba una palabra, una parte de un nombre o un folio. La lista se reduce mientras escribe. No importan las mayúsculas. |
+| 🏷️ **Filtrar** | Ver solo un grupo. | Pulse un botón, por ejemplo **Vinculaciones**. Lo demás no se borra, solo se oculta. El número junto a cada botón indica cuántos registros tiene ese grupo. |
+| ↕️ **Ordenar** | Cambiar qué aparece primero. | Elija una opción en **Ordenar por**. No oculta nada; solo acomoda la lista. |
+
+Las tres herramientas se combinan: puede buscar un nombre, filtrar un grupo y ordenar el resultado al mismo tiempo. Para volver a ver todo, borre el texto del buscador y pulse **Todas** o **Todos**.
+
+!!! tip "¿No aparece lo que busca?"
+
+    Casi siempre hay un filtro activo o texto en el buscador. Borre el buscador, pulse **Todas** o **Todos** y vuelva a intentarlo.
+
+### Qué encontrará en cada pantalla
+
+| Pantalla | Puede buscar por | Filtros: qué muestra cada uno | Ordenar por |
+|---|---|---|---|
+| **Mis participaciones** | Nombre de la actividad, lugar, opción o folio. | **Todas**: todo junto. **Convocatorias**: las actividades a las que se inscribe. **Vinculaciones**: las oportunidades que usted consiguió para ABAQ. | **Más recientes primero**. **Más antiguas primero**. **Por estado (por revisar primero)**: arriba lo que todavía espera la revisión de la Coordinación. |
+| **Notificaciones (campana)** | El texto del aviso. | **Todas**. **No leídas**: solo lo nuevo. **Convocatorias**. **Vinculaciones**. **Mi voluntariado**: avisos sobre su expediente y su programa. | Siempre de lo más nuevo a lo más antiguo, agrupado por día. |
+
+### Ejemplos de uso diario
+
+- ¿Qué me falta que me aprueben? En **Mis participaciones**, elija **Ordenar por → Por estado (por revisar primero)**.
+- ¿Dónde quedó mi vinculación? Pulse el filtro **Vinculaciones** o escriba su folio en el buscador.
+- ¿Qué avisos no he visto? Abra la campana y pulse **No leídas**.
