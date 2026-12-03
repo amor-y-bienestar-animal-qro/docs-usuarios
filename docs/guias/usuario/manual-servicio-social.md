@@ -116,6 +116,18 @@ La plataforma distingue dos formas de colaborar con ABAQ. Conocer la diferencia 
 
 ### 2.1 Iniciar sesión
 
+!!! abstract "Qué muestra esta vista"
+
+    **Qué muestra:** el formulario de acceso con correo, contraseña y la verificación anti-bot.
+
+    **Cuándo cambia:**
+
+    - Al iniciar sesión, la plataforma abre la pantalla que corresponde al estado de su expediente:
+    - **En revisión** o **No aprobado**: la pantalla del expediente (sección 3.7). No puede entrar al resto de la plataforma.
+    - **Aprobado**, la primera vez: la pantalla de expediente aprobado. Hasta que pulse **Ingresar a la Plataforma ABAQ**, cada inicio de sesión regresa ahí.
+    - **Activo** (ya ingresó antes): el **Panel de inicio** (capítulo 4).
+    - **Inactivo**: el **Panel de inicio** en modo de consulta. Puede revisar lo que ya hizo, pero no inscribirse a convocatorias ni registrar vinculaciones.
+
 Para ingresar al portal, diríjase a la página de acceso de ABAQ y complete el formulario de inicio de sesión:
 
 ![Formulario de inicio de sesión de ABAQ con correo institucional, contraseña y verificación de seguridad](attachments/login.png)
@@ -139,6 +151,16 @@ Si olvidó su contraseña, en la pantalla de inicio de sesión (`/auth/login`) p
 4. Al abrir el enlace recibido (`/auth/reset-password?token=...`), escriba y confirme su **Nueva contraseña** (mínimo 8 caracteres, cumpliendo las reglas de seguridad). Al guardar, el servidor actualiza la credencial y revoca las sesiones abiertas en otros dispositivos.
 
 ## 3. Registro de una nueva cuenta y onboarding
+
+!!! abstract "Qué muestra esta vista"
+
+    **Qué muestra:** la selección de modalidad, la creación de credenciales y las cuatro fases del expediente (Perfil, Inducción, Sobre mí y Documentos y consentimientos), con su avance.
+
+    **Cuándo cambia:**
+
+    - Las fases solo se abren después de elegir la modalidad y capturar correo y contraseña; si intenta entrar directo a una fase, la plataforma lo regresa al registro.
+    - Cada fase deja pasar a la siguiente cuando todos sus datos obligatorios son válidos.
+    - Al enviar la fase 4 se abre la pantalla del expediente (sección 3.7).
 
 El registro se realiza una sola vez y consta de una pantalla inicial de credenciales seguida de **cuatro fases** guiadas: perfil, inducción, «sobre mí» y documentos. Cada fase guarda en el almacenamiento local del navegador los datos del formulario a medida que avanza (etiqueta **Guardado**); sin embargo, **por seguridad la contraseña no se almacena en el navegador (`localStorage`)**, por lo que si recarga o cierra la pestaña durante las Fases 1 a 4 el guardián de seguridad (`OnboardingGuard`) lo redirigirá a `/auth/signup` para volver a ingresar su correo y contraseña antes de continuar con los datos ya capturados.
 
@@ -334,6 +356,16 @@ Si falta algún requisito, el botón muestra **Faltan N requisitos** y la pantal
 
 ### 3.7 Aprobación del expediente
 
+!!! abstract "Qué muestra esta vista"
+
+    **Qué muestra:** el estado de su expediente con su folio institucional, sus datos de registro y, según el estado, los documentos disponibles o las observaciones de la Coordinación.
+
+    **Cuándo cambia:**
+
+    - **En revisión**: la pantalla se actualiza sola cada 30 segundos mientras la tenga abierta y a la vista; también puede pulsar el botón para comprobar cambios.
+    - **Aprobado**: la pantalla cambia a «¡Felicidades! Tu cuenta ha sido activada», con su **Carta de inicio** y su **Constancia de participación en plática** para descargar y el botón **Ingresar a la Plataforma ABAQ**. Al pulsarlo pasa al **Panel de inicio** y esta pantalla ya no vuelve a aparecer al iniciar sesión.
+    - **No aprobado**: la pantalla cambia a «Solicitud no aprobada» con las observaciones; para corregir, regístrese de nuevo con el mismo correo y contraseña.
+
 Al enviar el formulario, la plataforma muestra la pantalla **¡Felicidades! Expediente recibido con éxito**, con el estado **En revisión por la coordinación**. Ahí puede consultar y copiar su **folio institucional** (botón **Copiar**), el nombre y correo registrados, la fecha de emisión del expediente y el tiempo de llenado.
 
 La Coordinación revisa los datos y documentos en **24 a 48 horas hábiles**, en estricto orden de registro. Cuando la solicitud se acepta, recibirá un correo y la pantalla se actualizará para permitir la descarga de su **Constancia** (de la plática de bienestar animal de inducción) y el ingreso a la plataforma, habilitándose además en **Mi perfil** su **Carta de inicio** (`SS-AAMMDD-XXXXXX-CI`). Para Servicio Social, la inducción registra **10 horas** acreditadas en el expediente.
@@ -344,7 +376,7 @@ Una vez aprobado, podrá:
 
 - Consultar y copiar su **folio institucional**, que lo identifica en todo el sistema.
 - Confirmar la concesión de **10 horas de servicio social** por completar la inducción.
-- Descargar la **Constancia de Inicio Oficial** mediante el botón **Descargar Constancia Oficial**.
+- Descargar su **Carta de inicio** y su **Constancia de participación en plática** con los botones **Carta de inicio** y **Constancia**.
 - Leer el mensaje de bienvenida de la Coordinación.
 - Ingresar con el botón **Ingresar a la Plataforma ABAQ**.
 
@@ -378,6 +410,15 @@ La Coordinación compara el expediente con sus documentos, por lo que debe captu
 Al guardar, la plataforma también **normaliza** lo que recibe: elimina espacios sobrantes, convierte el correo a minúsculas, descarta el prefijo `+52` de los teléfonos y guarda la CURP y la matrícula en mayúsculas. Si un dato no es válido, el alta se detiene y la plataforma muestra el motivo en la parte superior del formulario.
 
 ## 4. Panel de inicio
+
+!!! abstract "Qué muestra esta vista"
+
+    **Qué muestra:** las métricas de su servicio social (participaciones, horas acreditadas y pendientes de 480 h, progreso), sus datos de perfil, las **actividades pendientes**, el **historial de actividades** y las gráficas.
+
+    **Cuándo cambia:**
+
+    - Una actividad aparece en **Actividades pendientes** mientras está **Inscrito** o con **Asistencia** registrada.
+    - Pasa a **Historial de actividades** cuando la Coordinación la **valida** o la marca como **No asistió**.
 
 La sección **Inicio** concentra el resumen de su servicio social: métricas de avance, actividades pendientes, historial y gráficas de progreso.
 
@@ -415,9 +456,28 @@ Al final del panel se presentan dos gráficas:
 
 ## 5. Mis participaciones
 
+!!! abstract "Qué muestra esta vista"
+
+    **Qué muestra:** su agenda de las próximas dos semanas y la lista de participaciones en dos pestañas: **Para inscribirme y recientes** y **Mi historial**.
+
+    **Cuándo cambia:**
+
+    - La agenda cambia cada lunes: siempre muestra la semana en curso y la siguiente.
+    - Las participaciones pasan de una pestaña a otra según su fecha y su estado (sección 5.2).
+
 La sección **Mis participaciones** es el centro de gestión de sus convocatorias y vinculaciones.
 
 ### 5.1 Encabezado y agenda
+
+!!! abstract "Qué muestra esta vista"
+
+    **Qué muestra:** las convocatorias en las que está inscrito y sus vinculaciones (excepto las rechazadas) que caen en la semana en curso o en la siguiente, en los bloques **ESTA SEMANA** y **PRÓXIMA SEMANA**. La primera tarjeta lleva la marca **Tu siguiente actividad**.
+
+    **Cuándo cambia:**
+
+    - Cada lunes la ventana avanza una semana: lo de la semana anterior sale de la agenda y queda en la lista.
+    - Si cancela su asistencia o la Coordinación rechaza una vinculación, deja de aparecer en la agenda.
+    - Si no hay nada en esas dos semanas, la agenda muestra el mensaje de agenda vacía.
 
 ![Mis participaciones con métricas, agenda de próximas dos semanas y tarjetas de actividad](attachments/ss-04-participaciones-convocatorias.png)
 
@@ -436,6 +496,17 @@ El encabezado ofrece:
     ![Agenda de participación vacía con el mensaje No hay nada que hacer en tu agenda por ahora](attachments/ss-04b-agenda-vacia.png)
 
 ### 5.2 Búsqueda, filtros e inscripción
+
+!!! abstract "Qué muestra esta vista"
+
+    **Qué muestra:** la lista de convocatorias y vinculaciones como tarjetas, con buscador, filtros (**Todas**, **Convocatorias**, **Vinculaciones**) y orden.
+
+    **Cuándo cambia:**
+
+    - **Para inscribirme y recientes** muestra las convocatorias abiertas, sus convocatorias de los últimos 7 días y las que aún esperan validación (estado **Inscrito** o **Asistencia**), además de sus vinculaciones en revisión o de los últimos 7 días.
+    - Una participación pasa a **Mi historial** cuando han transcurrido **más de 7 días** desde su fecha. Si una convocatoria aún no se valida, se sigue mostrando también en **Para inscribirme y recientes** hasta que la Coordinación la valide.
+    - Al inscribirse, la tarjeta cambia de **Convocatoria abierta** a **Inscrito** y aparece en su agenda si cae en las próximas dos semanas.
+    - Con la cuenta **inactiva** ya no aparecen convocatorias abiertas: solo lo que usted ya realizó o registró.
 
 ![Lista de participaciones con buscador, filtros por tipo y botón de inscripción](attachments/ss-05-participaciones-tarjetas.png)
 
@@ -487,6 +558,15 @@ El botón **Ver detalles** expande la tarjeta y muestra la ficha resumen de la p
 
 ### 5.6 Mi historial
 
+!!! abstract "Qué muestra esta vista"
+
+    **Qué muestra:** la tabla de sus participaciones anteriores con folio, forma de participar, horas, evaluación, avance y fecha.
+
+    **Cuándo cambia:**
+
+    - Una convocatoria o vinculación entra a esta pestaña cuando han pasado más de 7 días desde su fecha.
+    - Las convocatorias que aún esperan validación se ven aquí y también en **Para inscribirme y recientes**, hasta que la Coordinación las valide.
+
 ![Mi historial de participación con tabla de folios, horas, evaluación, avance y fechas](attachments/ss-06-participaciones-historial.png)
 
 La pestaña **Mi historial** presenta la tabla **Mi historial de participación** con las participaciones anteriores, organizadas por las columnas:
@@ -532,6 +612,16 @@ Las horas que propone la plataforma se calculan así: **duración de la convocat
 La vista de tablero semanal (**Kanban**) es exclusiva de la Coordinación: en su cuenta, **Mis participaciones** se muestra siempre como lista.
 
 ## 6. Registro de vinculaciones
+
+!!! abstract "Qué muestra esta vista"
+
+    **Qué muestra:** el formulario para registrar una vinculación: tipo, fecha, evidencia y nota para la Coordinación.
+
+    **Cuándo cambia:**
+
+    - Los campos cambian según el **tipo de vinculación** elegido (sección 6.2).
+    - Al enviarla, la vinculación aparece en **Mis participaciones** como **Enviada** y después **En revisión**, hasta que la Coordinación la valida o la rechaza.
+    - Con la cuenta inactiva no es posible registrar vinculaciones.
 
 Una **vinculación** consiste en **conseguir para ABAQ una oportunidad** conforme al reglamento: por ejemplo, que alguien esterilice a su perro o gato, el lugar y el acuerdo para dar una plática, una adopción, la colocación de placas, la difusión en medios o una recaudación. Las vinculaciones se registran con su comprobante en formato `.PDF` y se acreditan únicamente tras la revisión de la Coordinación. Los **apoyos** en convocatorias publicadas por ABAQ no se registran aquí (véase la sección 1.2).
 
@@ -643,6 +733,15 @@ Al enviar el formulario, la vinculación recibe su folio `OP-…` y queda en el 
 Cuando la Coordinación aprueba la vinculación, el estado pasa a **3. Validada** y las horas se acreditan a su expediente; si la rechaza, verá el estado **Rechazada** con la posibilidad de corregir y volver a enviar.
 
 ## 7. Mi perfil
+
+!!! abstract "Qué muestra esta vista"
+
+    **Qué muestra:** su expediente completo en este orden: resumen y control de horas, información personal y de contacto (con contraseña y sesiones), redes sociales, reflexiones de inducción, semblanza e intereses, documentos del expediente, consentimientos y normativa, e historial institucional.
+
+    **Cuándo cambia:**
+
+    - Las secciones editables cambian a modo de edición con el botón **Editar información** y regresan a la vista normal al pulsar **Guardar cambios** o **Cancelar**.
+    - Los documentos institucionales aparecen en la sección de documentos en cuanto la Coordinación los emite.
 
 La sección **Mi perfil** presenta el expediente institucional del estudiante. Se organiza en **nueve bloques**: resumen y control de horas, datos personales y de contacto, contraseña y sesiones, documentos, semblanza e intereses, reflexiones de inducción, consentimientos, redes sociales e historial de folios.
 
@@ -774,6 +873,14 @@ Cada folio (por ejemplo, su folio de expediente `SS-…`, el folio `OP-EVE-…` 
 
 ## 8. Notificaciones
 
+!!! abstract "Qué muestra esta vista"
+
+    **Qué muestra:** el contador de avisos no leídos en la campana y, al abrirla, la lista de avisos.
+
+    **Cuándo cambia:**
+
+    - Un aviso deja de contarse como no leído al abrirlo o al marcar todos como leídos.
+
 ![Centro de notificaciones con tres avisos sin leer sobre vinculaciones aprobadas y no aprobadas](attachments/ss-11-notificaciones.png)
 
 El ícono de campana de la barra de navegación abre el **Centro de Notificaciones ABAQ**, que es el menú de notificaciones. Es un panel lateral con:
@@ -819,6 +926,15 @@ Algunos avisos llegan por los dos canales.
     Los correos llegan con el remitente **ABAQ Querétaro**. Si no los ve en su bandeja de entrada, revise la carpeta de correo no deseado y marque el remitente como seguro.
 
 ## 9. Uso desde dispositivos móviles
+
+!!! abstract "Qué muestra esta vista"
+
+    **Qué muestra:** las mismas pantallas, acomodadas para pantalla angosta.
+
+    **Cuándo cambia:**
+
+    - En pantallas de menos de 992 px de ancho, la barra superior se convierte en un menú de pantalla completa que se abre con el botón de menú.
+    - Las tablas con muchas columnas se muestran como tarjetas en celular y tableta (1024 px o menos), con una línea «etiqueta: valor» por dato.
 
 La plataforma es responsiva y adapta todas sus secciones a pantallas de teléfonos y tabletas.
 

@@ -59,6 +59,14 @@ El acceso al Organizador se otorga por invitación: un administrador de ABAQ reg
 
 ## 2. Iniciar sesión
 
+!!! abstract "Qué muestra esta vista"
+
+    **Qué muestra:** el formulario de acceso con correo y contraseña.
+
+    **Cuándo cambia:**
+
+    - Al iniciar sesión pasa a **Mis actividades**. Si su cuenta fue desactivada, el acceso se rechaza con un aviso.
+
 1. Ingrese a <https://organizador-production-4fc3.up.railway.app>.
 2. Escriba su correo electrónico y su contraseña.
 3. Presione el botón de inicio de sesión.
@@ -80,6 +88,17 @@ Para salir de la plataforma, utilice el botón «Cerrar sesión» de la barra su
 ---
 
 ## 3. Panel de tareas
+
+!!! abstract "Qué muestra esta vista"
+
+    **Qué muestra:** solo sus tareas, agrupadas en **Tareas pendientes**, **En proceso** y **Completadas**, la más nueva primero.
+
+    **Cuándo cambia:**
+
+    - Al pulsar **Iniciar tarea**, la tarjeta pasa de **Tareas pendientes** a **En proceso**.
+    - Al pulsar **Finalizar tarea** y registrar horas y beneficio, pasa a **Completadas**.
+    - Si un administrador mueve la tarea en su tablero, la tarjeta cambia a la sección correspondiente y usted recibe el aviso «Estado de tarea actualizado».
+    - Una tarea cancelada deja de mostrarse; si el administrador la reactiva, vuelve a **Tareas pendientes**.
 
 El panel «Mis actividades» concentra todas las tareas que un administrador le ha asignado. Cada tarea se muestra como una tarjeta con su nombre, categoría, prioridad, fecha límite y descripción.
 
@@ -179,6 +198,14 @@ Para mantener la bandeja ordenada, haga clic sobre una notificación para marcar
 ---
 
 ## 7. Calendario
+
+!!! abstract "Qué muestra esta vista"
+
+    **Qué muestra:** un mes con sus tareas **Pendientes** (ámbar) y **En proceso** (azul), cada una en el día de su fecha límite.
+
+    **Cuándo cambia:**
+
+    - Una tarea sale del calendario cuando se completa o se cancela, y aparece en otro día si cambia su fecha límite.
 
 El botón flotante del calendario abre una vista mensual con las tareas ubicadas en su fecha límite.
 
