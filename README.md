@@ -37,6 +37,6 @@ El sitio generado se guarda en `site/`, que no se versiona.
 
 ## Publicación
 
-Cada push a la rama `dev` despliega el sitio en Railway (integración con GitHub, usando `Dockerfile` y `railway.json`).
+Cada push a la rama `dev` despliega el sitio en Railway con `.github/workflows/deploy.yml` (secreto `RAILWAY_TOKEN`, usando `Dockerfile` y `railway.json`).
 
 > **Importante:** este repositorio es público. Solo deben vivir aquí los manuales de usuario: Zensical publica cualquier archivo `.md` dentro de `docs/`, aunque no aparezca en el menú.
