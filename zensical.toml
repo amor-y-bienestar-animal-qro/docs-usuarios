@@ -5,8 +5,8 @@ site_author = "Equipo de Desarrollo ABAQ"
 
 copyright = "Copyright &copy; 2026 ABAQ"
 
-repo_url = "https://github.com/amor-y-bienestar-animal/docs-usuarios"
-repo_name = "amor-y-bienestar-animal/docs-usuarios"
+repo_url = "https://github.com/amor-y-bienestar-animal-qro/docs-usuarios"
+repo_name = "amor-y-bienestar-animal-qro/docs-usuarios"
 edit_uri = "edit/dev/docs/"
 
 nav = [
