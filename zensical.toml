@@ -1,13 +1,12 @@
 [project]
 site_name = "ABAQ — Manuales de usuario (público)"
-site_url = "https://proyecto-web-abaq.github.io/documentation1/"
 site_description = "Manuales de usuario de MiPortal ABAQ y del Organizador ABAQ."
 site_author = "Equipo de Desarrollo ABAQ"
 
 copyright = "Copyright &copy; 2026 ABAQ"
 
-repo_url = "https://github.com/proyecto-web-abaq/documentation1"
-repo_name = "proyecto-web-abaq/documentation1"
+repo_url = "https://github.com/amor-y-bienestar-animal/docs-usuarios"
+repo_name = "amor-y-bienestar-animal/docs-usuarios"
 edit_uri = "edit/dev/docs/"
 
 nav = [

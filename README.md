@@ -2,7 +2,7 @@
 
 Sitio público con los manuales de usuario de la **Plataforma ABAQ** y del **Organizador ABAQ**, construido con [Zensical](https://zensical.org).
 
-Sitio publicado: <https://proyecto-web-abaq.github.io/documentation1/>
+El sitio se publica en Railway.
 
 ## Contenido
 
@@ -14,7 +14,7 @@ docs/
 │   └── usuario/                 # Manuales para Servicio Social y Voluntario General
 └── organizador-colaborador/            # Manual del colaborador de Organizador ABAQ
 ```
-*(El Manual para Administrador reside en el repositorio independiente `documentacion/`).*
+*(El Manual para Administrador reside en el repositorio independiente `docs-admin/`).*
 
 ## Desarrollo local
 
@@ -37,6 +37,6 @@ El sitio generado se guarda en `site/`, que no se versiona.
 
 ## Publicación
 
-Cada push a la rama `dev` publica el sitio en GitHub Pages mediante `.github/workflows/docs.yml`.
+Cada push a la rama `dev` despliega el sitio en Railway (integración con GitHub, usando `Dockerfile` y `railway.json`).
 
 > **Importante:** este repositorio es público. Solo deben vivir aquí los manuales de usuario: Zensical publica cualquier archivo `.md` dentro de `docs/`, aunque no aparezca en el menú.
